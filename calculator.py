@@ -16,3 +16,6 @@ def divide(x,y):
     return "Error. Can't be zero"
   else:
     return x / y
+  
+def usse(x,y):
+  return x ** y
